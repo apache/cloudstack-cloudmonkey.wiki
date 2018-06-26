@@ -17,6 +17,7 @@ Download the binary for Linux or Mac based on your platform and move it to a dir
 sudo wget <file link> -O /usr/local/bin/cmk
 sudo chmod +x /usr/local/cmk
 ```
+![cloudmonkey on Ubuntu 18.04](images/ubuntu-install.png)
 
 ## Install on Windows
 
