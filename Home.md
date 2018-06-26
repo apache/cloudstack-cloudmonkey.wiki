@@ -3,7 +3,8 @@ Welcome to the Cloudstack cloudmonkey wiki!
 # History
 
 Legacy Python-based cloudmonkey can be installed using: `pip install cloudmonkey`
-Docs for legacy cloudmonkey: https://cwiki.apache.org/confluence/display/CLOUDSTACK/CloudStack+cloudmonkey+CLI
+
+Docs for legacy `cloudmonkey`: https://cwiki.apache.org/confluence/display/CLOUDSTACK/CloudStack+cloudmonkey+CLI
 
 # Install
 
