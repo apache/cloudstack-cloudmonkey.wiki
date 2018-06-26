@@ -15,4 +15,6 @@ domain* | The user's domain | /
 apikey* | The user's API key | 
 secretkey* | The user's secret key | 
 
-Note: Options marked with * are settings per server profile
+Notes:
+- Options marked with * are settings per server profile
+- When both api/secret key and username/passwords are provided, the api/secret keys take precedence for API authentication and encoding
