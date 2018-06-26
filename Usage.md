@@ -25,4 +25,4 @@ Successfully logged in and saved credentials to the server profile.
 (mycloud) 🐱 > sync
 ⣟ 😺 discovering APIs, please wait...
 ```
-You can also use the `set` command to set the various server profile specific options.
+You can also use the `set` command to set the various server profile specific options. The cloudmonkey configuration is stored at `~/.cmk/config` file, the `~/.cmk` directory also contains the API cache and history files.
