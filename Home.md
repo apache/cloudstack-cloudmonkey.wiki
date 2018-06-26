@@ -30,7 +30,7 @@ CloudMonkey on Ubuntu GNU/Linux 18.04:
 
 CloudMonkey on OSX:
 
-![cloudmonkey on OSX](images/darwin-install.png)
+![cloudmonkey on OSX](images/darwin-install.gif)
 
 CloudMonkey on Windows:
 
