@@ -17,10 +17,21 @@ Download the binary for Linux or Mac based on your platform and move it to a dir
 sudo wget <file link> -O /usr/local/bin/cmk
 sudo chmod +x /usr/local/cmk
 ```
-![cloudmonkey on Ubuntu 18.04](images/ubuntu-install.png)
 
 ## Install on Windows
 
 Download the Windows specific `.exe` executable file and copy it to a directory which on the cmd's PATH such as `C:\Windows\System32\`. Launch cmd.exe or powershell and see if you can run/access `cmk.exe`.
+
+### Screenshots
+
+CloudMonkey on Ubuntu GNU/Linux 18.04:
+
+![cloudmonkey on Ubuntu 18.04](images/ubuntu-install.png)
+
+CloudMonkey on OSX:
+
+![cloudmonkey on OSX](images/darwin-install.png)
+
+CloudMonkey on Windows:
 
 ![cloudmonkey on Windows 10](images/windows-install.png)
