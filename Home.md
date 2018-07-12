@@ -15,7 +15,7 @@ To install the modern Apache CloudStack cloudmonkey or `cmk`, please download th
 Download the binary for Linux or Mac based on your platform and move it to a directory that is on `$PATH` such as `/usr/local/bin`. For example:
 ```
 sudo wget <file link> -O /usr/local/bin/cmk
-sudo chmod +x /usr/local/cmk
+sudo chmod +x /usr/local/bin/cmk
 ```
 
 ## Install on Windows
