@@ -39,6 +39,65 @@ Discovered 610 APIs
 ```
 You can also use the `set` command to set the various server profile specific options. The cloudmonkey configuration is stored at `~/.cmk/config` file. The `~/.cmk` directory also contains the API cache at `~/.cmk/profiles`.
 
+## Getting help
+
+Help for any API command can be obtained using `<cmd> -h`, for example:
+
+```
+> help
+usage: cmk [flags] [commands|apis] [-h]
+
+CloudMonkey (cmk) 🐵 is a command line interface for Apache CloudStack.
+
+Allowed flags:
+  -h        Show this help message or API doc when specified after an API
+  -v        Print version
+  -o        API response output format: json, text, table, column, csv
+  -p        Server profile
+  -d        Enable debug mode
+
+Default commands:
+  exit      Exits
+  help      Help
+  set       Configures options for cmk
+  sync      Discovers and updates APIs
+  version   Version info
+
+> list users -h
+> help listUsers
+```
+
+A typical help doc for an api will list all available acceptable arguments and required arguments.
+
+Example help for `listUsers` API:
+```
+> list users  -h
+listUsers: Lists user accounts
+API Params               Type     Description
+==========               ====     ===========
+account                  string   list resources by account. Must be used w
+                                  ith the domainId parameter.
+accounttype              long     List users by account type. Valid types i
+                                  nclude admin, domain-admin, read-only-ad
+                                  min, or user.
+domainid                 uuid     list only resources belonging to the doma
+                                  in specified
+id                       uuid     List user by ID.
+isrecursive              boolean  defaults to false, but if true, lists all
+                                   resources from the parent specified by 
+                                  the domainId till leaves.
+keyword                  string   List by keyword
+listall                  boolean  If set to false, list only resources belo
+                                  nging to the command's caller; if set to
+                                   true - list resources that the caller i
+                                  s authorized to see. Default value is fa
+                                  lse
+page                     integer  
+pagesize                 integer  
+state                    string   List users by state of the user account.
+username                 string   List user by the username
+```
+
 ## Making API requests
 
 Try autocompletion using tabbing:
@@ -77,44 +136,3 @@ Try autocompletion using tabbing:
 }
 ```
 Consult the API docs at http://cloudstack.apache.org/api.html
-
-## Getting help
-
-Help for any API command can be obtained using `<cmd> -h`, for example:
-
-```
-> help
-> list users -h
-> help listUsers
-```
-
-A typical help doc for an api will list all available acceptable arguments and required arguments.
-
-Example help for `listUsers` API:
-```
-> list users  -h
-listUsers: Lists user accounts
-API Params               Type     Description
-==========               ====     ===========
-account                  string   list resources by account. Must be used w
-                                  ith the domainId parameter.
-accounttype              long     List users by account type. Valid types i
-                                  nclude admin, domain-admin, read-only-ad
-                                  min, or user.
-domainid                 uuid     list only resources belonging to the doma
-                                  in specified
-id                       uuid     List user by ID.
-isrecursive              boolean  defaults to false, but if true, lists all
-                                   resources from the parent specified by 
-                                  the domainId till leaves.
-keyword                  string   List by keyword
-listall                  boolean  If set to false, list only resources belo
-                                  nging to the command's caller; if set to
-                                   true - list resources that the caller i
-                                  s authorized to see. Default value is fa
-                                  lse
-page                     integer  
-pagesize                 integer  
-state                    string   List users by state of the user account.
-username                 string   List user by the username
-```
