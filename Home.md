@@ -22,16 +22,8 @@ sudo chmod +x /usr/local/bin/cmk
 
 Download the Windows specific `.exe` executable file and copy it to a directory which on the cmd's PATH such as `C:\Windows\System32\`. Launch cmd.exe or powershell and see if you can run/access `cmk.exe`.
 
-### Screenshots
+### Demo
 
-CloudMonkey on Ubuntu GNU/Linux 18.04:
+CloudMonkey v6.0.0-beta3 on Ubuntu GNU/Linux 18.10:
 
-![cloudmonkey on Ubuntu 18.04](images/ubuntu-install.png)
-
-CloudMonkey on OSX:
-
-![cloudmonkey on OSX](images/darwin-install.gif)
-
-CloudMonkey on Windows:
-
-![cloudmonkey on Windows 10](images/windows-install.png)
+![cloudmonkey on Ubuntu 18.04](https://user-images.githubusercontent.com/95203/51963822-bf97e380-248a-11e9-9779-69f0fb2d7cec.gif)
