@@ -4,10 +4,8 @@ The default server profile has the name `localcloud` with defaults (such as url 
 
 ```
 $ cmk
-Loaded in-built API cache. Failed to read API cache, please run 'sync'.
-Apache CloudStack 🐵 cloudmonkey 6.x.y
-Type "help" for details, "sync" to update API cache or press tab to list options
-Report issues here: https://github.com/apache/cloudstack-cloudmonkey/issues
+Apache CloudStack 🐵 CloudMonkey 6.0.0
+Report issues: https://github.com/apache/cloudstack-cloudmonkey/issues
 
 (localcloud) 🐱 > set profile mycloud
 Loaded server profile: mycloud
@@ -15,14 +13,12 @@ Url:         http://localhost:8080/client/api
 Username:    admin
 Domain:      /
 API Key:     
+Total APIs:  595    
 
 (mycloud) 🐱 > set url http://myprovider.cloud/client/api
-(mycloud) 🐱 > login 
-✔ Username: myusername
-✔ Password: **************
-✔ Domain: mydomain
-Successfully logged in and saved credentials to the server profile.
+(mycloud) 🐱 > set username myusername
+(mycloud) 🐱 > set password mypassword
 (mycloud) 🐱 > sync
-⣟ 😺 discovering APIs, please wait...
+Discovered 610 APIs
 ```
-You can also use the `set` command to set the various server profile specific options. The cloudmonkey configuration is stored at `~/.cmk/config` file, the `~/.cmk` directory also contains the API cache and history files.
+You can also use the `set` command to set the various server profile specific options. The cloudmonkey configuration is stored at `~/.cmk/config` file. The `~/.cmk` directory also contains the API cache at `~/.cmk/profiles`.
