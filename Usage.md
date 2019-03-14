@@ -73,6 +73,11 @@ Some APIs accept array or maps as their arguments, in that case use `arg0.key=va
 > create networkoffering supportedservices=Dhcp,Dns serviceproviderlist[0].service=Dhcp serviceproviderlist[0].provider=VirtualRouter serviceproviderlist[1].service=Dns serviceproviderlist[1].provider=VirtualRouter
 ```
 
+Content of a file can be passed using a special syntax of `@/path/to/file` passed to the API request. For example:
+```
+> upload customcertificate certificate=@/tmp/c.crt privatekey=@/tmp/c.key domainsuffix=some.domain.com
+```
+
 ## Text processing using pipes
 
 Text processing is very easy, one can pipe the output to other terminal tools such as awk, sed, grep, jq etc. Examples:
