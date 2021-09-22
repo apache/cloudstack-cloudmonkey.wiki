@@ -9,7 +9,6 @@ prompt          = 🐱
 asyncblock      = true
 timeout         = 1800
 output          = json
-paramcompletion = true
 verifycert      = true
 profile         = localcloud
 
@@ -34,12 +33,13 @@ timeout | The API timeout in seconds | 1800
 output | The API response output format, valid options: json, table, text, column, csv | json
 verifycert | Whether to verify X509/TLS certificate if URL is https enabled | true
 profile | The server profile name, `set` will switch to an existing profile or create a new profile with default if it does not exist | localcloud
+autocomplete| To enable or disable auto-completion of an API's parameter values| true
 url* | The CloudStack server API url | http://localhost:8080/client/api
 username* | The user's username | admin
 password* | The user's password | password
 domain* | The user's domain | /
 apikey* | The user's API key | 
-secretkey* | The user's secret key | 
+secretkey* | The user's secret key |
 
 Notes:
 - Options marked with `*` are settings server profile settings, other settings are core/global settings.
