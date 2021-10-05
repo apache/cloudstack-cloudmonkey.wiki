@@ -6,6 +6,10 @@ Docs for legacy `cloudmonkey`: https://cwiki.apache.org/confluence/display/CLOUD
 
 Starting version 6.0.0, the modern cloudmonkey `cmk` is a fast and simplified Go-port of the original tool with some backward incompatibilities and reduced feature set. It ships as a standalone 64-bit executable binary for several platforms such as Linux, Mac and Windows.
 
+### Contributing
+
+See https://github.com/apache/cloudstack-cloudmonkey#development
+
 ### Demo
 
 CloudMonkey v6.0.0-beta3 on Ubuntu GNU/Linux 18.10:
