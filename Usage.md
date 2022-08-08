@@ -111,7 +111,7 @@ When `asynblock` is false, CloudMonkey will return a `jobid` which can be used t
 
 ## Output
 
-Irrespective of the configured output, the `filter` argument can be clubbed with an API request to filter the API response based on the provided list of comma-separated response keys.
+Irrespective of the configured output, the `filter` argument can be clubbed with an API request (generally with list/get APIs) to filter the API response based on the provided list of comma-separated response keys.
 
 The `JSON` output is the default output. For example:
 
