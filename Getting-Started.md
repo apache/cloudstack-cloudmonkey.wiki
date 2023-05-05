@@ -20,7 +20,7 @@ The default server profile has the name `localcloud` with defaults (such as url 
 
 ```
 $ cmk
-Apache CloudStack 🐵 CloudMonkey 6.0.0
+Apache CloudStack 🐵 CloudMonkey 6.3.0
 Report issues: https://github.com/apache/cloudstack-cloudmonkey/issues
 
 (localcloud) 🐱 > set profile mycloud
@@ -29,14 +29,16 @@ Url:         http://localhost:8080/client/api
 Username:    admin
 Domain:      /
 API Key:     
-Total APIs:  595    
+Discovered 697 APIs
 
 (mycloud) 🐱 > set url http://myprovider.cloud/client/api
 (mycloud) 🐱 > set username myusername
 (mycloud) 🐱 > set password mypassword
 (mycloud) 🐱 > sync
-Discovered 610 APIs
+Discovered 697 APIs
 ```
+
+
 You can also use the `set` command to set the various server profile specific options. The cloudmonkey configuration is stored at `~/.cmk/config` file. The `~/.cmk` directory also contains the API cache at `~/.cmk/profiles`.
 
 ## Getting help
@@ -117,19 +119,20 @@ Try autocompletion using tabbing:
   "user": [
     {
       "account": "admin",
-      "accountid": "79665239-3cd4-11e9-bf33-f4d1082409e6",
+      "accountid": "2b3f2497-e99b-11ed-b9b2-1e005c000265",
       "accounttype": 1,
-      "apikey": "...redacted...",
-      "created": "2019-03-02T15:48:07+0000",
+      "apikey": "LIN6rqXuaJwMPfGYFh13qDwYz5VNNz1J2J6qIOWcd3oLQOq0WtD4CwRundBL6rzXToa3lQOC_vKjI3nkHtiD8Q",
+      "created": "2023-05-03T10:13:37+0000",
       "domain": "ROOT",
-      "domainid": "7965d079-3cd4-11e9-bf33-f4d1082409e6",
-      "email": "admin@mailprovider.com",
-      "firstname": "Admin",
-      "id": "7966afa9-3cd4-11e9-bf33-f4d1082409e6",
+      "domainid": "0e605be7-e99b-11ed-b9b2-1e005c000265",
+      "firstname": "admin",
+      "id": "2b401a22-e99b-11ed-b9b2-1e005c000265",
+      "is2faenabled": false,
+      "is2famandated": false,
       "iscallerchilddomain": false,
       "isdefault": true,
-      "lastname": "User",
-      "roleid": "852a28b1-3cd4-11e9-bf33-f4d1082409e6",
+      "lastname": "cloud",
+      "roleid": "1e9c0c8b-e99b-11ed-b9b2-1e005c000265",
       "rolename": "Root Admin",
       "roletype": "Admin",
       "state": "enabled",
