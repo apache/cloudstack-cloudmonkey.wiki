@@ -34,6 +34,7 @@ output | The API response output format, valid options: json, table, text, colum
 verifycert | Whether to verify X509/TLS certificate if URL is https enabled | true
 profile | The server profile name, `set` will switch to an existing profile or create a new profile with default if it does not exist | localcloud
 autocomplete| To enable or disable auto-completion of an API's parameter values| true
+postrequest| To enable or disable using HTTP POST for all API requests| true
 url* | The CloudStack server API url | http://localhost:8080/client/api
 username* | The user's username | admin
 password* | The user's password | password
