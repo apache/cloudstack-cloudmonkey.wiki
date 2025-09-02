@@ -54,6 +54,8 @@ Ctrl+r (reverse search), Ctrl+a (start of the line), Ctrl+e (end of the line), C
 
 The command history can be accessed by using up/down arrow keys as well and it is saved at `~/.cmk/history`.
 
+Starting with the 6.5.0 release, the shell will prompt for 2FA during login when mandated for the caller account.
+
 ## Debugging
 
 Debugging in log is disabled, but you can enable debugging on console by starting CloudMonkey with `cmk -d` or use `set debug [true|false]`.
@@ -235,4 +237,23 @@ echo "Added secondary storage"
  
 $cli update zone allocationstate=Enabled id=$zone_id
 echo "Basic zone deloyment completed!"
+```
+
+## File Upload With getUploadParams APIs
+CloudStack exposes APIs (for ISOs, templates, and volumes) that return upload parameters—an upload URL and form fields—for an authenticated HTTP POST. Starting with CloudMonkey 6.5.0, a new `filepath` parameter lets the CLI consume that API response and perform the upload directly. The parameter accepts multiple files as a comma-separated list, and when used in the interactive shell it displays per-file progress.
+
+```
+(localcloud) 🐱 > get uploadparamsforvolume format=qcow2 hypervisor=kvm name=systemvm-image-upload zoneid=e58d87c5-bc92-47f3-9395-ce3f1a0dd415 filepath=/root/systemvmtemplate-4.20.2-x86_64-kvm.qcow2
+{
+  "getuploadparams": {
+    "expires": "2025-08-15T08:39:19.045Z",
+    "id": "1254350d-639d-4778-9b11-6a123db7c2dd",
+    "metadata": "i1wBGothRVWB4h/MAjWZ50AeASpRM9uazN8taEsWnm8wFV4egq/TkELz0bQOZ8PZ0EhnIgBsIcboMxpp/3ECVFd4Sw/JDM9TAIm3ERDfhcdkq6BfZiFx6b5ZMq50xOQXwI1Z4/ljRGhPc2/EkRPjC10ZrZkeHANa0U7hSfpSw2gKFk0mdopLhJWCA06XSHE9gWsCG4VNpJbe8HV6y/knnxXkkYdBsRXZPOTgqn2E/MncRIHny/kGoDDkz+OlR0NP7l/9L9tufpXb+TfQq6W52JAZW7zMABCmYaMqCTrMSzlloeZNiKe1FAhBRHpOLVfrSBOFhnt9sASLZXnq1vU6OtOmyaBdul1pobsYLwXFwXYXktvocgACq6atuqcyK4KRljsXRwPUS9qhYjmNH0pa/zMUG/ctTa0eecGlzqHIYVXgDEmaxb8DJeFvA4wST5hceZkcG3E6J+P82diLzyc0Jk1Xy2TgQuH05gygAeCxLKgcHFTOUGEhGJylIMigftxlN0rRjKAWo4kFYeGTEsG8Ux+VLddaP/H3JbiKdRkuRM7vUNkZz96SBMuSFGHMUy4=",
+    "postURL": "https://10-0-55-22.sbcloud.uk/upload/1254350d-639d-4778-9b11-6a123db7c2dd",
+    "signature": "oKST8NtYinWur9XvZF1rhjL6mK0="
+  }
+}
+Uploading files for getUploadParamsForVolume : [/root/systemvmtemplate-4.20.2-x86_64-kvm.qcow2]
+[1/1] systemvmtemplate-4.20.2-x86_64-kvm.qcow2	[========================] ✅
+All files uploaded successfully.
 ```
